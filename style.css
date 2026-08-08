@@ -1,0 +1,295 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8faf8;
+    color: #222;
+}
+
+/* Navbar */
+
+header {
+    background: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 18px 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #1b4332;
+}
+
+.logo span {
+    color: #52b788;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 35px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: #2d6a4f;
+}
+
+.login-btn {
+    padding: 10px 22px;
+    border: none;
+    border-radius: 25px;
+    background: #2d6a4f;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+/* Hero */
+
+.hero {
+    min-height: 600px;
+    max-width: 1200px;
+    margin: auto;
+    padding: 80px 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero-content h1 {
+    font-size: 62px;
+    line-height: 1.1;
+    color: #1b4332;
+}
+
+.hero-content h1 span {
+    color: #52b788;
+}
+
+.hero-content p {
+    margin-top: 25px;
+    font-size: 18px;
+    line-height: 1.7;
+    color: #666;
+}
+
+.hero-buttons {
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+}
+
+.primary-btn,
+.secondary-btn {
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.primary-btn {
+    border: none;
+    background: #2d6a4f;
+    color: white;
+}
+
+.primary-btn:hover {
+    background: #1b4332;
+}
+
+.secondary-btn {
+    border: 2px solid #2d6a4f;
+    background: transparent;
+    color: #2d6a4f;
+}
+
+/* Hero Card */
+
+.hero-card {
+    width: 330px;
+    padding: 50px 30px;
+    text-align: center;
+
+    background: white;
+    border-radius: 25px;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+.food-icon {
+    font-size: 80px;
+    margin-bottom: 20px;
+}
+
+.hero-card h3 {
+    font-size: 25px;
+    color: #1b4332;
+    margin-bottom: 12px;
+}
+
+.hero-card p {
+    color: #777;
+    line-height: 1.6;
+}
+
+/* About */
+
+.about {
+    background: #d8f3dc;
+    text-align: center;
+    padding: 80px 30px;
+}
+
+.about h2,
+.services h2,
+.contact h2 {
+    font-size: 38px;
+    color: #1b4332;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+    color: #555;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+/* Services */
+
+.services {
+    padding: 80px 30px;
+    text-align: center;
+}
+
+.service-container {
+    max-width: 1100px;
+    margin: 40px auto 0;
+
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.service-card {
+    width: 31%;
+    background: white;
+    padding: 35px 25px;
+
+    border-radius: 18px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+}
+
+.icon {
+    font-size: 45px;
+    margin-bottom: 18px;
+}
+
+.service-card h3 {
+    color: #2d6a4f;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    color: #666;
+    line-height: 1.6;
+}
+
+/* Contact */
+
+.contact {
+    text-align: center;
+    padding: 80px 30px;
+    background: #b7e4c7;
+}
+
+.contact p {
+    margin-bottom: 25px;
+    color: #555;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #1b4332;
+    color: white;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .nav-links {
+        display: none;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 60px;
+    }
+
+    .hero-content h1 {
+        font-size: 45px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .service-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .service-card {
+        width: 90%;
+    }
+
+    .hero-card {
+        width: 90%;
+    }
+}
